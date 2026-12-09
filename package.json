@@ -1,0 +1,10 @@
+{
+  "name": "barcode-label-run-audit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Audit authorized barcode serials against a physical label impression ledger",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}

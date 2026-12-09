@@ -1,0 +1,20 @@
+{
+  "runs": [
+    {"id":"cartons","prefix":"BOX-","width":4,"first":100,"last":104},
+    {"id":"pallets","prefix":"PLT-","width":3,"first":7,"last":7}
+  ],
+  "events": [
+    {"id":"evt01","type":"print","serial":"BOX-0100","impression":"a1"},
+    {"id":"evt02","type":"spoil","impression":"a1"},
+    {"id":"evt03","type":"reprint","serial":"BOX-0100","impression":"a2","replaces":"a1"},
+    {"id":"evt04","type":"print","serial":"BOX-0101","impression":"b1"},
+    {"id":"evt05","type":"print","serial":"BOX-0101","impression":"b2"},
+    {"id":"evt06","type":"print","serial":"BOX-0102","impression":"c1"},
+    {"id":"evt06","type":"print","serial":"BOX-0102","impression":"c1"},
+    {"id":"evt07","type":"print","serial":"BOX-0103","impression":"d1"},
+    {"id":"evt08","type":"spoil","impression":"d1"},
+    {"id":"evt09","type":"print","serial":"BOX-0110","impression":"x1"},
+    {"id":"evt10","type":"spoil","impression":"x1"},
+    {"id":"evt11","type":"print","serial":"PLT-007","impression":"p1"}
+  ]
+}
